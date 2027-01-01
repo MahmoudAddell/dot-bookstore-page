@@ -27,7 +27,7 @@ Audit of my live lab page (Mobile, 1 January 2027): <https://mahmoudaddell.githu
 
 - Lighthouse Mobile Performance of 90 or more, with LCP of 2.5 s or less, on the home and catalogue pages.
 - Accessibility of 95 or more, with alt text on every book cover and text contrast of at least 4.5:1.
-- A customer can search by title or author and see results in under 2 seconds.
+- A customer can search by title or author and see results in under 2 seconds on a 4G connection.
 
 ## 4. Proposed site
 
